@@ -1,0 +1,24 @@
+<<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>formulario</title>
+	<link rel = "stylesheet"type="text/css"href="../css/estilos.css">
+	<script src ="/js/script.js" defer></script>
+</head>
+<body>
+	<div class ="container">
+	<h1 id= "texto">formulario</h1>
+	<form action= "guardar.php" method="POST" id="formulario">
+		<label for ="nombre">nombre;</label>
+		<input class="form-control" type="text" name="nombre" id="nombre">
+		<label>correo:
+			<input class="form-control" type="email" name="corre">
+		</label>
+		<button class = "btn btn-primary" type="submit">guardar datos </button>
+
+	</form>
+	<div id="respuesta"></div>
+</body>
+</html>
